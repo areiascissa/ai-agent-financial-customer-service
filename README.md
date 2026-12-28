@@ -1,3 +1,28 @@
+# AI Agent — Financial Customer Service
+
+**Prompt Engineering · AI Safety · v1.0.1**
+
+A prompt engineering project designed to define, evaluate and refine the behavior of a financial customer service AI agent in a simulated banking environment.
+
+| Test scenarios | Approval rate | Improvement |
+| :---: | :---: | :---: |
+| **8** | **100% (8/8)** | **+25 pp** |
+
+*Results based on eight documented manual behavioral test scenarios. No production banking integrations or production-level security guarantees.*
+
+**Key competencies**
+
+- Prompt Engineering
+- LLM Guardrails
+- Prompt Injection Resistance
+- Human-in-the-Loop
+- Data Privacy
+- Behavioral Evaluation
+
+[Prompt](prompt.md) · [Test Cases](tests/test_cases.md) · [Test Results](tests/test_results.md)
+
+---
+
 # Agente de Atendimento Financeiro Inteligente
 
 Projeto de Engenharia de Prompt desenvolvido por Cissa Areias para o desafio criativo **Projetando o Prompt de um Agente de Atendimento ao Cliente**, do Bootcamp Bradesco – Agentes de IA do Zero à Prática, na DIO.
